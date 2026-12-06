@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>How to edit my website</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, friendly instructions for a non-developer.
+   IDEA: a printed quick-start card: three numbered steps, each with a drawn screen.
+   PICTURE: simplified mock screens of GitHub and the admin panel, with the click target highlighted.
+   COLOUR and TYPE: the website's teal, terracotta and saffron; Fraunces + Source Sans 3.
+   LAYOUT: one column of steps, the mock screen beside each step, stacking on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1719);--bg2:light-dark(#f1f6f6,#122124);--ink:light-dark(#13201f,#e8efee);--mute:light-dark(#4f5f5e,#9fb1af);--line:light-dark(#d6e2e1,#24393c);--teal:#0e5a64;--terra:#c4553a;--saff:#e8a93a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--teal);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}
+header p{max-width:60ch;opacity:.9;margin:.6rem 0 0}
+main{max-width:1100px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,48px);align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+.n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--terra);color:#fff;font-family:Fraunces,serif;font-size:22px;margin-bottom:10px}
+h2{font-size:28px;margin-bottom:.5rem}
+ol,ul{padding-left:1.2rem}li{margin:.3rem 0}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none;margin:.4rem 0}
+.go:focus-visible{outline:3px solid var(--saff);outline-offset:2px}
+.note{color:var(--mute);font-size:15.5px}
+.screen{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2);box-shadow:0 14px 30px rgba(0,0,0,.08);font-size:14px}
+.bar{display:flex;gap:6px;align-items:center;padding:8px 12px;background:light-dark(#e3ebea,#1a2c2f)}
+.bar i{width:10px;height:10px;border-radius:50%;background:light-dark(#c3d0cf,#36504f)}
+.bar span{margin-left:8px;color:var(--mute);font-size:12.5px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.body{padding:16px}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);margin-bottom:8px}
+.lab{color:var(--mute);font-size:12.5px;margin:6px 0 4px}
+.hl{outline:3px solid var(--saff);outline-offset:2px}
+.radio{display:flex;gap:8px;align-items:center;padding:4px 0}
+.radio b{width:14px;height:14px;border-radius:50%;border:2px solid var(--mute);flex:none}
+.radio.on b{border-color:var(--teal);background:radial-gradient(var(--teal) 40%,transparent 45%)}
+.btn{display:inline-block;padding:7px 14px;border-radius:6px;background:#1f883d;color:#fff;font-weight:600}
+.btn.t{background:var(--teal)}
+.side{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px}
+.side div.m{padding:6px 8px;border-radius:6px}
+.side div.m.on{background:color-mix(in srgb,var(--teal) 16%,transparent)}
+.img{height:70px;border-radius:8px;background:linear-gradient(135deg,var(--teal),var(--terra));display:grid;place-items:center;color:#fff}
+.tip{background:color-mix(in srgb,var(--saff) 18%,var(--bg));border-left:4px solid var(--saff);padding:14px 18px;border-radius:8px;margin-top:28px}
+@media(max-width:760px){.step{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>How to edit your website</h1>
+  <p>You set it up once (about two minutes). After that you can change photos, text and news posts whenever you like.</p>
+</header>
+<main>
+
+<section class="step">
+  <div>
+    <span class="n">1</span>
+    <h2>Create your editing key</h2>
+    <p>This button opens GitHub with almost everything already filled in.</p>
+    <a class="go" href="https://github.com/settings/personal-access-tokens/new?name=Website+admin&description=Lets+me+edit+my+academic+website&target_name=abdessamedzaaraoui-cell&expires_in=366&contents=write" target="_blank" rel="noopener">Open the pre-filled GitHub page</a>
+    <ol>
+      <li>Under <b>Repository access</b>, click <b>Only select repositories</b> and pick <b>abdessamedzaaraoui-cell.github.io</b>.</li>
+      <li>Scroll down and click the green <b>Generate token</b> button.</li>
+    </ol>
+    <p class="note">Everything else (name, one-year expiry, permission to edit) is already set.</p>
+  </div>
+  <div class="screen" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i><span>github.com/settings/personal-access-tokens/new</span></div>
+    <div class="body">
+      <div class="lab">Token name</div><div class="row">Website admin</div>
+      <div class="lab">Expiration</div><div class="row">366 days</div>
+      <div class="lab">Repository access</div>
+      <div class="row hl" style="display:block">
+        <div class="radio"><b></b>Public repositories</div>
+        <div class="radio"><b></b>All repositories</div>
+        <div class="radio on"><b></b><strong>Only select repositories</strong></div>
+        <div style="margin:6px 0 2px 22px;padding:6px 8px;border:1px dashed var(--teal);border-radius:6px">abdessamedzaaraoui-cell.github.io</div>
+      </div>
+      <div class="lab">Permissions</div><div class="row"><span>Contents</span><span>Read and write</span></div>
+      <div style="margin-top:10px"><span class="btn hl">Generate token</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="step">
+  <div>
+    <span class="n">2</span>
+    <h2>Copy the key</h2>
+    <p>GitHub now shows a long code starting with <b>github_pat_</b>. Click the copy icon next to it.</p>
+    <p class="note">Treat it like a password: don't share it. GitHub shows it only once, but you only need it once, because your browser remembers it.</p>
+  </div>
+  <div class="screen" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i><span>github.com/settings/personal-access-tokens</span></div>
+    <div class="body">
+      <div class="row" style="background:color-mix(in srgb,#1f883d 12%,var(--bg))">Make sure to copy your token now. You won't be able to see it again.</div>
+      <div class="row"><code style="overflow-wrap:anywhere">github_pat_11ABCDEF0…</code><span class="hl" style="padding:2px 8px;border-radius:6px">⧉ copy</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="step">
+  <div>
+    <span class="n">3</span>
+    <h2>Sign in to your admin page</h2>
+    <a class="go" href="https://abdessamedzaaraoui-cell.github.io/admin/" target="_blank" rel="noopener">Open my admin page</a>
+    <ol>
+      <li>Click <b>Sign in with token</b>.</li>
+      <li>Paste the key and confirm.</li>
+    </ol>
+    <p class="note">Bookmark the address: <b>abdessamedzaaraoui-cell.github.io/admin</b></p>
+  </div>
+  <div class="screen" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i><span>abdessamedzaaraoui-cell.github.io/admin/</span></div>
+    <div class="body" style="text-align:center;padding:30px 16px">
+      <div style="font-family:Fraunces,serif;font-size:20px;margin-bottom:14px">Website administration</div>
+      <div style="margin-bottom:10px"><span class="btn t" style="opacity:.6">Sign in with GitHub</span></div>
+      <div><span class="btn t hl">Sign in with token</span></div>
+      <div class="row" style="margin:14px auto 0;max-width:280px;color:var(--mute)">Paste your key here</div>
+    </div>
+  </div>
+</section>
+
+<section class="step">
+  <div>
+    <h2>Then edit anything</h2>
+    <ul>
+      <li><b>Photo, name, biography, links:</b> “Profile, portrait and name scripts”. Click the portrait to upload a new one.</li>
+      <li><b>News post with a picture:</b> “News posts” → <b>Add</b> → date, title, text, picture.</li>
+      <li><b>Gallery:</b> “Photo gallery” → add or remove photos, edit captions.</li>
+      <li><b>Thesis, publications, talks, posters, teaching, events:</b> open the section, click an entry, edit.</li>
+    </ul>
+    <p>Click <b>Save</b>. The live site updates within one or two minutes; refresh to see it.</p>
+  </div>
+  <div class="screen" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i><span>abdessamedzaaraoui-cell.github.io/admin/</span></div>
+    <div class="body side">
+      <div>
+        <div class="m on">News posts</div><div class="m">Photo gallery</div><div class="m">Profile and portrait</div><div class="m">Thesis</div><div class="m">Publications</div><div class="m">Talks</div><div class="m">Posters</div><div class="m">Teaching</div><div class="m">Events</div>
+      </div>
+      <div>
+        <div class="lab">Title</div><div class="row">A poster on syncretism</div>
+        <div class="lab">Picture</div><div class="img">click to upload</div>
+        <div class="lab">Text</div><div class="row" style="height:46px"></div>
+        <div style="text-align:right"><span class="btn t hl">Save</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tip"><b>Prefer not to do it yourself?</b> Just tell Claude in your project what to change (a new photo, a corrected title, a new post), and it will be updated for you.</div>
+</main>
+</body>
+</html>
