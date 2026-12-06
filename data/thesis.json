@@ -1,0 +1,41 @@
+{
+  "title": "Issues in the Phonology and Morphology of Moroccan Arabic: A Constraint-Based Analysis",
+  "institutions": "Mohammed V University in Rabat (FLSH) · Université Paris 8 (ED 224, SFL UMR 7023)",
+  "supervisors": "",
+  "years": "2024–",
+  "summary": "The thesis asks how a single constraint-based grammar can derive the full range of exponence relations found in Moroccan Arabic morphology. Exponence is understood in Matthews's sense, as the relation between morphosyntactic properties and their formal realisation. The corpus covers noun and adjective plurals, agentive and instrument nouns, active and passive participles, comparatives, and perfective/imperfective syncretism.",
+  "types": [
+    {
+      "name": "Multiple exponence",
+      "def": "One property is realised by more than one exponent in the same word.",
+      "note": "Noun plurals in Moroccan Arabic are treated as a case of obligatory multiple exponence (cf. Caballero & Harris 2012; Harris 2017)."
+    },
+    {
+      "name": "Cumulative exponence",
+      "def": "One exponent realises more than one property at once.",
+      "note": "The adjective plural suffixes -in / -at: -at realises gender as well as number."
+    },
+    {
+      "name": "Syncretism",
+      "def": "Distinct cells of a paradigm share one form.",
+      "note": "Perfective/imperfective syncretism and feature neutralisation (cf. Baerman, Brown & Corbett 2005)."
+    },
+    {
+      "name": "Zero exponence",
+      "def": "A property value is not realised by any overt segment.",
+      "note": "Zero and empty morphs, kept apart from each other."
+    },
+    {
+      "name": "Discontinuous exponence",
+      "def": "A single exponent is realised in non-adjacent positions.",
+      "note": "Active and passive participles: originally separate pieces, with a vowel inserted into the root to meet structural requirements."
+    },
+    {
+      "name": "Subtractive exponence",
+      "def": "A property is realised by removing phonological material from the base.",
+      "note": "Treated in an output-oriented framework (cf. Trommer & Zimmermann 2014)."
+    }
+  ],
+  "examples_note": "",
+  "image": ""
+}

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdessamed Zaaraoui · Linguistics</title>
+<meta name="description" content="Abdessamed Zaaraoui, doctoral researcher in linguistics: phonology–morphology interface, exponence, Moroccan Arabic, Tashlhiyt.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Sans+3:wght@400;600&family=Noto+Serif:ital@0;1&family=Noto+Naskh+Arabic:wght@500&family=Noto+Sans+Tifinagh&family=Noto+Sans+Syriac&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a scholar's personal site: warm, precise, confident.
+   IDEA: a page from a field notebook on Moroccan languages: scripts, trees, tableaux.
+   PICTURE: the name turning through ten scripts, beside a portrait framed in a Moroccan arch, over zellige.
+   COLOUR and TYPE: Fes-tile teal ground, terracotta support, saffron accent; Fraunces + Source Sans 3, Noto for scripts and IPA.
+   LAYOUT: full-bleed teal hero, white bands, wide figures, timeline, carousel, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1719);--bg2:light-dark(#f1f6f6,#122124);--ink:light-dark(#13201f,#e8efee);--mute:light-dark(#4f5f5e,#9fb1af);
+--teal:#0e5a64;--teal2:#0a434b;--terra:#c4553a;--saff:#e8a93a;--line:light-dark(#d6e2e1,#24393c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px);margin-bottom:.5em}
+h3{font-size:22px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--bg2)}
+.lead{font-size:19px;color:var(--mute);max-width:62ch;margin:0 0 2rem}
+.ipa{font-family:"Noto Serif",serif}.ar{font-family:"Noto Naskh Arabic",serif}.tfng{font-family:"Noto Sans Tifinagh",sans-serif}
+.syc{font-family:"Noto Sans Syriac",sans-serif}.eth{font-family:"Noto Sans Ethiopic",sans-serif}.sar{font-family:"Noto Sans Old South Arabian",sans-serif}.phn{font-family:"Noto Sans Phoenician",sans-serif}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:1rem;padding:.6rem max(5vw,16px);background:color-mix(in srgb,var(--teal2) 94%,transparent);color:#fff;backdrop-filter:blur(6px)}
+.nav .brand{font-family:Fraunces,serif;font-size:20px;text-decoration:none;margin-right:auto}
+.nav .links{display:flex;gap:1.2rem;overflow-x:auto}
+.nav .links a{text-decoration:none;opacity:.85;white-space:nowrap;font-size:15px;padding:.6rem 0}
+.nav .links a:hover{opacity:1;color:var(--saff)}
+/* hero */
+.hero{position:relative;background:var(--teal);color:#fff;overflow:hidden;padding:0 max(5vw,16px)}
+.hero .zel{position:absolute;inset:0;width:100%;height:100%;opacity:.13}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(40px,7vw,96px) 0 clamp(36px,5vw,64px)}
+.kick{color:var(--saff);font-weight:600;font-size:16px;margin:0 0 .6rem}
+.big{font-family:Fraunces,serif;font-size:clamp(36px,5.6vw,72px);line-height:1.1;min-height:2.3em;display:flex;align-items:flex-end;margin:0;transition:opacity .4s,transform .4s}
+.big.out{opacity:0;transform:translateY(10px)}
+.biglab{font-size:15px;opacity:.8;margin:.4rem 0 1.6rem;min-height:1.5em}
+.scripts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:1.8rem}
+.scripts button{all:unset;cursor:pointer;padding:10px 12px;border:1px solid rgba(255,255,255,.22);border-radius:10px;background:rgba(255,255,255,.05);min-height:44px;transition:background .2s,border-color .2s}
+.scripts button:hover,.scripts button:focus-visible{background:rgba(255,255,255,.12)}
+.scripts button.on{border-color:var(--saff);background:rgba(232,169,58,.16)}
+.scripts b{display:block;font-weight:400;font-size:17px;line-height:1.35}
+.scripts small{display:block;font-size:12.5px;opacity:.7}
+.affil{opacity:.9;margin:0 0 1.2rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:44px;padding:0 18px;border-radius:999px;background:#fff;color:var(--teal2);text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.arch{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:3/4}
+.arch .frame{position:absolute;inset:0;border-radius:190px 190px 14px 14px;overflow:hidden;background:#e9e2d4;border:6px solid var(--saff);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.arch .tag{position:absolute;left:-18px;bottom:28px;background:var(--terra);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.arch .tag span{display:block;font-family:"Noto Serif",serif;font-size:18px}
+.ribbon{background:var(--teal2);color:#cfe3e2;white-space:nowrap;overflow:hidden;font-family:"Noto Serif",serif;font-size:22px;padding:12px 0}
+.ribbon div{display:inline-block;animation:slide 70s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:2.4rem}
+.stats div{background:var(--bg);padding:22px}
+.stats b{display:block;font-family:Fraunces,serif;font-size:44px;line-height:1;color:var(--terra)}
+.stats span{color:var(--mute);font-size:15px}
+/* areas */
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.card svg{width:100%;height:150px;margin-bottom:12px}
+.card p{margin:.4rem 0 0;color:var(--mute);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+/* exponence explorer */
+.ttl{font-family:Fraunces,serif;font-style:italic;font-size:22px;margin:0 0 .4rem}
+.meta{color:var(--mute);font-size:15px;margin:0 0 1.4rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:1.6rem 0 1rem}
+.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.tabs button:focus-visible,.scripts button:focus-visible{outline:2px solid var(--saff);outline-offset:2px}
+.explorer{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,32px)}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.exdef{font-size:20px;margin:.3rem 0 1rem}
+.exnote{color:var(--mute)}
+.draw{stroke-dasharray:400;stroke-dashoffset:400;animation:dr 1s ease forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+/* lists */
+.pubs{display:grid;gap:14px}
+.pub{display:grid;grid-template-columns:88px minmax(0,1fr);gap:18px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.pub .yr{font-family:Fraunces,serif;font-size:30px;color:var(--teal);line-height:1}
+.pill{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--terra) 14%,transparent);color:var(--terra);font-weight:600;margin-bottom:6px}
+.pub .t{font-family:Fraunces,serif;font-size:20px;line-height:1.25;margin:0 0 4px}
+.pub .v{color:var(--mute);font-size:15.5px;margin:0}
+.pub a.doi{display:inline-block;margin-top:8px;color:var(--teal);font-weight:600;font-size:15px}
+.tl{position:relative;margin:0;padding:0 0 0 28px;list-style:none;border-left:2px solid var(--line)}
+.tl li{position:relative;margin:0 0 26px}
+.tl li::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--saff);border:3px solid var(--bg)}
+.tl .d{font-weight:600;color:var(--terra);font-size:15px}
+.tl .t{font-family:Fraunces,serif;font-size:20px;line-height:1.25;margin:2px 0}
+.tl .w{color:var(--mute);font-size:15.5px}
+.empty{color:var(--mute);font-style:italic}
+.teach{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.teach .card h3{font-size:21px;margin:.2rem 0 .3rem}
+.teach .per{color:var(--terra);font-weight:600;font-size:14px}
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.ev .card .role{font-size:13px;font-weight:600;color:var(--teal)}
+/* news */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.post{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.post img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 35%;display:block;cursor:zoom-in}
+.post .in{padding:18px 20px}
+.post .d{color:var(--terra);font-weight:600;font-size:14px}
+.post h3{font-size:21px;margin:.3rem 0 .5rem}
+.post p{margin:0 0 .6rem;color:var(--mute);font-size:16px}
+.post a.more{color:var(--teal);font-weight:600}
+.cardimg{width:calc(100% + 40px);margin:-20px -20px 14px;aspect-ratio:16/10;object-fit:cover;border-radius:16px 16px 0 0;cursor:zoom-in}
+.tl .ph{display:block;width:min(100%,320px);aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-top:10px;cursor:zoom-in}
+.tl a.sl{color:var(--teal);font-weight:600;font-size:15px}
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{flex:0 0 min(80vw,360px);scroll-snap-align:start;margin:0}
+.gal img,.gal video,.gal .ph{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block;background:#000}.gal img{cursor:zoom-in}
+.gal .ph{background:var(--teal);display:grid;place-items:center;color:#fff;overflow:hidden}
+.gal figcaption{font-size:15px;color:var(--mute);margin-top:6px}
+.galnav{display:flex;gap:8px;margin-bottom:14px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+/* contact */
+.contact{background:var(--terra);color:#fff}
+.contact .two{align-items:center}
+.contact .lead{color:#fde9e2}
+form{display:grid;gap:12px}
+label{font-size:14px;font-weight:600}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border-radius:10px;border:0;margin-top:4px;color:#13201f;background:#fff}
+form button{min-height:48px;border:0;border-radius:999px;background:var(--teal2);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.sent{font-weight:600}
+footer{background:var(--teal2);color:#cfe3e2;padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:15px}
+.lb{position:fixed;inset:0;background:rgba(5,15,16,.92);display:none;place-items:center;z-index:50;padding:20px}
+.lb.on{display:grid}.lb img{max-width:92vw;max-height:84vh;border-radius:10px}
+@media(max-width:900px){.hero .wrap,.two,.explorer{grid-template-columns:minmax(0,1fr)}.areas{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.arch{width:min(70vw,300px)}.nav .links{display:none}}
+@media(max-width:600px){.areas{grid-template-columns:minmax(0,1fr)}.pub{grid-template-columns:minmax(0,1fr);gap:6px}.big{min-height:2.4em}.scripts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.ribbon div{animation:none}.draw{animation:none;stroke-dashoffset:0}.big{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="nav"><a class="brand" href="#top">A. Zaaraoui</a><div class="links"><a href="#research">Research</a><a href="#thesis">Thesis</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="top">
+  <svg class="zel" aria-hidden="true"><defs><pattern id="z" width="80" height="80" patternUnits="userSpaceOnUse"><g fill="none" stroke="#fff" stroke-width="1.4"><path d="M40 4 50 30 76 40 50 50 40 76 30 50 4 40 30 30Z"/><rect x="22" y="22" width="36" height="36" transform="rotate(45 40 40)"/><rect x="22" y="22" width="36" height="36"/><circle cx="40" cy="40" r="7"/><path d="M0 0 12 12M80 0 68 12M0 80 12 68M80 80 68 68"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#z)"/></svg>
+  <div class="wrap">
+    <div>
+      <p class="kick" id="kick">Doctoral researcher in linguistics</p>
+      <h1 class="big" id="big">Abdessamed Zaaraoui</h1>
+      <p class="biglab" id="biglab">Latin script</p>
+      <div class="scripts" id="scripts" role="group" aria-label="My name in different scripts"></div>
+      <p class="affil" id="affil"></p>
+      <div class="btns" id="btns"></div>
+    </div>
+    <div class="arch">
+      <div class="frame"><img id="portrait" src="" alt="Portrait of Abdessamed Zaaraoui"></div>
+      <div class="tag">Native speaker of Rabat Darija<span>[ʕabdə sˤamˤad azʕrawi]</span></div>
+    </div>
+  </div>
+</header>
+<div class="ribbon" aria-hidden="true"><div>ʔ · ʕ · ħ · χ · ʁ · q · sˤ · tˤ · dˤ · zˤ · ə · ʃ · ʒ · ɣ · ˈσ · √ktb · -in · -at · ∅ · ☞ · *COMPLEX · MAX-IO · DEP-IO · REALIZE-MORPHEME · ⵜⴰⵛⵍⵃⵉⵜ · الدارجة · العربية · ⵜⴰⵎⴰⵣⵉⵖⵜ · σ → O N C · [+PL] · [+F] · ʔ · ʕ · ħ · χ · ʁ · q · sˤ · tˤ · dˤ · zˤ · ə · ʃ · ʒ · ɣ · ʔ · ʕ · ħ · χ · ʁ · q · sˤ · tˤ · dˤ · zˤ · ə · ʃ · ʒ · ɣ · ˈσ · √ktb · -in · -at · ∅ · ☞ · *COMPLEX · MAX-IO · DEP-IO · REALIZE-MORPHEME · ⵜⴰⵛⵍⵃⵉⵜ · الدارجة · العربية · ⵜⴰⵎⴰⵣⵉⵖⵜ · σ → O N C · [+PL] · [+F] · ʔ · ʕ · ħ · χ · ʁ · q · sˤ · tˤ · dˤ · zˤ · ə · ʃ · ʒ · ɣ · </div></div>
+
+<section class="band" id="research"><div class="wrap">
+  <h2>Where phonology meets morphology</h2>
+  <p class="lead" id="bio"></p>
+  <div class="areas">
+    <div class="card">
+      <svg viewBox="0 0 300 150" aria-label="Prosodic tree of the word [sˤamˤad]"><g stroke="var(--mute)" stroke-width="1.5" fill="none"><path d="M150 22 150 44M150 58 95 82M150 58 205 82M95 96 70 118M95 96 120 118M205 96 175 118M205 96 205 118M205 96 235 118"/></g><g font-family="Noto Serif" font-size="17" text-anchor="middle" fill="var(--ink)"><text x="150" y="18">ω</text><text x="150" y="56">Ft</text><text x="95" y="94">σ</text><text x="205" y="94">σ</text><text x="70" y="136">sˤ</text><text x="120" y="136" fill="var(--terra)">a</text><text x="175" y="136">mˤ</text><text x="205" y="136" fill="var(--terra)">a</text><text x="235" y="136">d</text></g></svg>
+      <h3>Prosodic structure</h3><p>Syllables, feet and the shape conditions that morphology must satisfy.</p></div>
+    <div class="card">
+      <svg viewBox="0 0 300 150" aria-label="A schematic OT tableau"><g font-family="Source Sans 3" font-size="13" fill="var(--ink)"><rect x="20" y="10" width="260" height="130" fill="none" stroke="var(--mute)"/><path d="M20 38H280M110 10V140M167 10V140M224 10V140M20 72H280M20 106H280" stroke="var(--line)" stroke-width="1.4"/><text x="34" y="29" font-family="Noto Serif">/input/</text><text x="118" y="29">*CMPLX</text><text x="178" y="29">MAX</text><text x="234" y="29">DEP</text><text x="30" y="60">☞ a.</text><text x="244" y="60">*</text><text x="36" y="94">b.</text><text x="130" y="94" fill="var(--terra)">*!</text><text x="36" y="128">c.</text><text x="186" y="128" fill="var(--terra)">*!</text></g></svg>
+      <h3>Optimality Theory</h3><p>Constraint ranking and realisational OT as the engine of exponence.</p></div>
+    <div class="card">
+      <svg viewBox="0 0 300 150" aria-label="Vowel space of Moroccan Arabic"><path d="M40 18H262L215 132H112Z" fill="color-mix(in srgb,var(--teal) 10%,transparent)" stroke="var(--teal)" stroke-width="1.6"/><g font-family="Noto Serif" font-size="24" fill="var(--ink)" text-anchor="middle"><text x="62" y="44">i</text><text x="242" y="44">u</text><text x="160" y="84" fill="var(--terra)">ə</text><text x="165" y="126">a</text></g></svg>
+      <h3>Moroccan Arabic</h3><p>Darija phonology and morphology, from a native speaker's vantage point in Rabat.</p></div>
+    <div class="card">
+      <svg viewBox="0 0 300 150" aria-label="Root and pattern"><g font-family="Noto Serif" font-size="22" text-anchor="middle"><g fill="var(--teal)"><circle cx="70" cy="45" r="22" fill="color-mix(in srgb,var(--teal) 15%,transparent)"/><circle cx="150" cy="45" r="22" fill="color-mix(in srgb,var(--teal) 15%,transparent)"/><circle cx="230" cy="45" r="22" fill="color-mix(in srgb,var(--teal) 15%,transparent)"/><text x="70" y="53">C₁</text><text x="150" y="53">C₂</text><text x="230" y="53">C₃</text></g><g fill="var(--terra)"><text x="110" y="122">V</text><text x="190" y="122">V</text></g><path d="M70 70 70 110M150 70 150 110M230 70 230 110" stroke="var(--mute)" stroke-dasharray="3 4"/><text x="150" y="146" font-size="13" fill="var(--mute)" font-family="Source Sans 3">root + template</text></g></svg>
+      <h3>Templatic morphology</h3><p>Roots, patterns and vowel insertion in participles and plurals.</p></div>
+    <div class="card">
+      <svg viewBox="0 0 300 150" aria-label="Paradigm grid with syncretic cells"><g font-family="Source Sans 3" font-size="13" fill="var(--ink)" text-anchor="middle"><text x="120" y="22">SG</text><text x="210" y="22">PL</text><text x="40" y="62">M</text><text x="40" y="112">F</text></g><g stroke="var(--mute)" fill="none"><rect x="75" y="32" width="90" height="48"/><rect x="165" y="32" width="90" height="48"/><rect x="75" y="80" width="90" height="48"/><rect x="165" y="80" width="90" height="48"/></g><rect x="167" y="34" width="86" height="92" rx="6" fill="color-mix(in srgb,var(--saff) 30%,transparent)" stroke="var(--saff)" stroke-width="2"/><text x="210" y="86" text-anchor="middle" font-family="Noto Serif" font-size="15" fill="var(--terra)">one form</text></svg>
+      <h3>Syncretism</h3><p>Shared forms across paradigm cells and the neutralisation of features.</p></div>
+    <div class="card">
+      <svg viewBox="0 0 300 150" aria-label="Scripts of Moroccan languages"><g text-anchor="middle" fill="var(--ink)"><text x="150" y="48" font-family="Noto Naskh Arabic" font-size="30">الدارجة</text><text x="80" y="110" font-family="Noto Sans Tifinagh" font-size="24" fill="var(--teal)">ⵜⴰⵛⵍⵃⵉⵜ</text><text x="222" y="110" font-family="Noto Naskh Arabic" font-size="26" fill="var(--terra)">العربية</text></g></svg>
+      <h3>Comparative work</h3><p>Tashlhiyt and other Amazigh varieties, with Standard Arabic as a point of comparison.</p></div>
+  </div>
+  <div class="stats" id="stats"></div>
+</div></section>
+
+<section class="band alt" id="thesis"><div class="wrap">
+  <h2>The thesis: exponence in Moroccan Arabic</h2>
+  <p class="ttl" id="tt"></p>
+  <p class="meta" id="tm"></p>
+  <p class="lead" id="ts"></p>
+  <img id="timg" class="zoom" alt="" hidden style="width:100%;max-height:420px;object-fit:cover;border-radius:16px;margin:0 0 1rem">
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="explorer">
+    <div class="fig"><svg id="exsvg" role="img" aria-label="Exponence diagram"></svg></div>
+    <div><h3 id="exname"></h3><p class="exdef" id="exdef"></p><p class="exnote" id="exnote"></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <h2>News</h2>
+  <p class="lead">Recent talks, posters and research updates.</p>
+  <div class="news" id="posts"></div>
+</div></section>
+
+<section class="band alt" id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <p class="lead">Articles, chapters and theses. The complete, up-to-date list is on <a id="schol" href="#">Google Scholar</a>.</p>
+  <div class="pubs" id="pubs"></div>
+</div></section>
+
+<section class="band" id="talks"><div class="wrap two">
+  <div><h2>Conference presentations</h2><ol class="tl" id="talklist"></ol></div>
+  <div><h2>Posters</h2><ol class="tl" id="posterlist"></ol></div>
+</div></section>
+
+<section class="band alt" id="teaching"><div class="wrap">
+  <h2>Teaching</h2>
+  <p class="lead">Courses taught at the Faculty of Letters and Human Sciences, Mohammed V University in Rabat.</p>
+  <div class="teach" id="teach"></div>
+</div></section>
+
+<section class="band" id="events"><div class="wrap">
+  <h2>Events, training and collaborations</h2>
+  <div class="ev" id="evs"></div>
+  <h3 style="margin:2.2rem 0 1rem">Collaborations</h3>
+  <div class="ev" id="collab"></div>
+</div></section>
+
+<section class="band alt" id="gallery"><div class="wrap">
+  <h2>Gallery</h2>
+  <p class="lead">Moments from conferences, workshops and events.</p>
+  <div class="galnav"><button id="gp" aria-label="Previous photo">‹</button><button id="gn" aria-label="Next photo">›</button></div>
+  <div class="gal" id="gal" tabindex="0"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap two">
+  <div><h2>Get in touch</h2><p class="lead">For research questions, collaborations, talks or teaching, write to me at <b id="mail"></b>, or send a message here.</p><div class="btns" id="btns2"></div></div>
+  <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Message<textarea name="message" rows="5" required></textarea></label>
+    <button type="submit">Send message</button><p class="sent" id="sent" hidden></p>
+  </form>
+</div></section>
+
+<footer><span>© <span id="yr"></span> Abdessamed Zaaraoui · Rabat · Paris</span><span class="ipa">/ˈlæŋɡwɪdʒ/ · <span class="ar">لُغَة</span> · <span class="tfng">ⵜⵓⵜⵍⴰⵢⵜ</span> · langue</span></footer>
+<div class="lb" id="lb"><img alt=""></div>
+
+<script id="site-data" type="application/json">__DATA__</script>
+<script>
+{
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const fmt = d => { const [y,m,dd] = String(d).split('-').map(Number); if (!m) return d; return new Date(y, m-1, dd||1).toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'}); };
+const cls = {arabic:'ar', ipa:'ipa', tifinagh:'tfng', syriac:'syc', ethiopic:'eth', musnad:'sar', phoenician:'phn'};
+const rtl = ['arabic','syriac','musnad','phoenician'];
+const DIAG = {
+  'Multiple exponence': {top:['PL'], bot:['exponent 1','exponent 2'], links:[[0,0],[0,1]]},
+  'Cumulative exponence': {top:['PL','F'], bot:['-at'], links:[[0,0],[1,0]]},
+  'Syncretism': {top:['PFV cell','IPFV cell'], bot:['one shared form'], links:[[0,0],[1,0]], topLabel:'paradigm cells'},
+  'Zero exponence': {top:['F'], bot:['∅'], links:[[0,0]]},
+  'Discontinuous exponence': {top:['PTCP'], bot:['piece 1','√ root','piece 2'], links:[[0,0],[0,2]], root:1},
+  'Subtractive exponence': {top:['F'], bot:['base − segment'], links:[[0,0]], cut:true}
+};
+let D = JSON.parse($('site-data').textContent);
+
+function render() {
+  const p = D.profile, th = D.thesis, v = p.name_variants || [];
+  $('kick').textContent = p.title;
+  if (p.portrait) $('portrait').src = p.portrait;
+  $('affil').innerHTML = (p.affiliations||[]).map(esc).join('<br>');
+  $('scripts').innerHTML = v.map((x,k) => `<button data-k="${k}" aria-pressed="false"><b class="${cls[x.class]||''}" dir="${rtl.includes(x.class)?'rtl':'ltr'}">${esc(x.text)}</b><small>${esc(x.label)}</small></button>`).join('');
+  const L = p.links || {};
+  const lk = [['scholar','Google Scholar'],['linkedin','LinkedIn'],['orcid','ORCID'],['researchgate','ResearchGate']].filter(([k]) => L[k])
+    .map(([k,n],i) => `<a class="btn${i?' ghost':''}" href="${esc(L[k])}" target="_blank" rel="noopener">${n}</a>`).join('');
+  $('btns').innerHTML = lk + `<a class="btn ghost" href="#contact">Contact</a>`;
+  $('btns2').innerHTML = lk.replaceAll(' ghost','');
+  $('schol').href = L.scholar || '#';
+  $('bio').textContent = p.bio;
+  $('mail').textContent = p.email;
+  const n = a => (a||[]).length;
+  $('stats').innerHTML = [[n(D.publications),'publications and theses'],[n(D.talks) + n(D.posters),'talks and posters'],[3,'languages of study'],[n(v),'scripts for one name']]
+    .map(([a,b]) => `<div><b>${a}</b><span>${b}</span></div>`).join('');
+  $('tt').textContent = th.title;
+  $('tm').textContent = [th.institutions, th.supervisors && 'Supervision: ' + th.supervisors, th.years].filter(Boolean).join(' · ');
+  $('ts').textContent = th.summary;
+  if (th.image) { $('timg').src = th.image; $('timg').hidden = false; } else $('timg').hidden = true;
+  $('tabs').innerHTML = (th.types||[]).map((t,k) => `<button role="tab" data-k="${k}">${esc(t.name)}</button>`).join('');
+  $('pubs').innerHTML = [...(D.publications||[])].sort((a,b) => b.year - a.year).map(x => `<article class="pub"><div class="yr">${esc(x.year)}</div><div><span class="pill">${esc(x.type)}</span><p class="t">${esc(x.title)}</p><p class="v">${esc(String(x.authors).replace(/\.$/,''))}. ${esc(x.venue)}</p>${x.link ? `<a class="doi" href="${esc(x.link)}" target="_blank" rel="noopener">Read online →</a> ` : ''}${x.pdf ? `<a class="doi" href="${esc(x.pdf)}" target="_blank" rel="noopener">PDF →</a>` : ''}</div></article>`).join('');
+  const byD = a => [...(a||[])].sort((x,y) => String(y.date).localeCompare(String(x.date)));
+  const tli = x => `<li><div class="d">${fmt(x.date)} · ${esc(x.kind)}</div><p class="t">${esc(x.title)}</p><div class="w">${esc(x.event)}, ${esc(x.place)}${x.with ? ' · with ' + esc(x.with) : ''}</div>${x.slides ? `<a class="sl" href="${esc(x.slides)}" target="_blank" rel="noopener">Slides / PDF →</a>` : ''}${x.photo ? `<img class="ph zoom" src="${esc(x.photo)}" alt="${esc(x.title)}" loading="lazy">` : ''}</li>`;
+  $('talklist').innerHTML = byD(D.talks).map(tli).join('') || '<li class="empty">Coming soon.</li>';
+  $('posterlist').innerHTML = byD(D.posters).map(tli).join('') || '<li class="empty">Posters will be listed here.</li>';
+  $('teach').innerHTML = (D.teaching||[]).map(t => `<div class="card">${t.image ? `<img class="cardimg zoom" src="${esc(t.image)}" alt="" loading="lazy">` : ''}<span class="per">${esc(t.period)}</span><h3>${esc(t.course)}</h3><div>${esc(t.programme)}</div><p>${esc(t.details || t.institution)}</p></div>`).join('');
+  $('evs').innerHTML = byD(D.events).map(e => `<div class="card">${e.image ? `<img class="cardimg zoom" src="${esc(e.image)}" alt="${esc(e.title)}" loading="lazy">` : ''}<span class="role">${esc(e.role)} · ${fmt(e.date)}</span><h3 style="font-size:19px;margin:.3rem 0">${esc(e.title)}</h3><p>${esc(e.place)}</p></div>`).join('');
+  $('collab').innerHTML = (D.collaborations||[]).map(c => `<div class="card"><h3 style="font-size:20px">${esc(c.name)}</h3><p>${esc([c.affiliation, c.topic].filter(Boolean).join(' · '))}</p></div>`).join('');
+  $('posts').innerHTML = byD(D.posts).map(x => `<article class="post">${x.image ? `<img class="zoom" src="${esc(x.image)}" alt="${esc(x.title)}" loading="lazy">` : ''}<div class="in"><span class="d">${fmt(x.date)}</span><h3>${esc(x.title)}</h3>${String(x.body||'').split(/\n\s*\n/).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('')}${x.link ? `<a class="more" href="${esc(x.link)}" target="_blank" rel="noopener">Read more →</a>` : ''}</div></article>`).join('') || '<p class="empty">No posts yet.</p>';
+  const g = D.gallery || [];
+  const motifs = ['σ','☞','ʕ','√','∅','ⵣ'];
+  $('gal').innerHTML = g.length ? g.map(x => `<figure>${x.video ? `<video src="${esc(x.video)}" poster="${esc(x.image)}" controls muted playsinline preload="none"></video>` : `<img class="zoom" src="${esc(x.image)}" alt="${esc(x.caption)}" loading="lazy">`}<figcaption>${esc(x.caption)}${x.link ? ` · <a href="${esc(x.link)}" target="_blank" rel="noopener">link</a>` : ''}</figcaption></figure>`).join('')
+    : motifs.map((m,i) => `<figure><div class="ph" style="background:${['#0e5a64','#c4553a','#0a434b'][i%3]}"><span class="ipa" style="font-size:110px;opacity:.85">${m}</span></div><figcaption>Photographs from conferences and events will appear here.</figcaption></figure>`).join('');
+  $('yr').textContent = new Date().getFullYear();
+  setName(0); showType(0);
+}
+
+let ni = 0, timer;
+function setName(k) {
+  const v = D.profile.name_variants || []; if (!v.length) return;
+  const big = $('big'); big.classList.add('out');
+  setTimeout(() => { ni = k; const x = v[k]; big.textContent = x.text; big.className = 'big ' + (cls[x.class]||''); big.dir = rtl.includes(x.class) ? 'rtl' : 'ltr'; $('biglab').textContent = x.label;
+    document.querySelectorAll('#scripts button').forEach((b,j) => { b.classList.toggle('on', j === k); b.setAttribute('aria-pressed', j === k); }); }, 380);
+}
+function startCycle() { clearInterval(timer); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => setName((ni + 1) % D.profile.name_variants.length), 3000); }
+
+let ti = 0;
+function showType(k) {
+  ti = k; const t = (D.thesis.types||[])[k]; if (!t) return;
+  document.querySelectorAll('#tabs button').forEach((b,j) => { b.classList.toggle('on', j === k); b.setAttribute('aria-selected', j === k); });
+  $('exname').textContent = t.name; $('exdef').textContent = t.def; $('exnote').textContent = t.note;
+  drawType();
+}
+function drawType() {
+  const s = $('exsvg'), t = (D.thesis.types||[])[ti]; if (!t) return;
+  const W = s.clientWidth || 500, H = s.clientHeight || 300, d = DIAG[t.name] || {top:['property'], bot:['exponent'], links:[[0,0]]};
+  const bw = Math.min(150, W / (Math.max(d.top.length, d.bot.length) + .6)), bh = 46;
+  const pos = (n, i) => W/2 + (i - (n-1)/2) * (bw + 18);
+  const yT = 40, yB = H - 40 - bh;
+  const box = (x, y, label, fill, ink, dash) => `<rect x="${x - bw/2}" y="${y}" width="${bw}" height="${bh}" rx="10" fill="${fill}" stroke="${ink}" stroke-width="1.6" ${dash ? 'stroke-dasharray="5 5"' : ''}/><text x="${x}" y="${y + 29}" text-anchor="middle" font-family="Noto Serif" font-size="${W < 420 ? 13 : 16}" fill="${ink === 'none' ? '#fff' : 'var(--ink)'}">${esc(label)}</text>`;
+  let o = `<text x="16" y="22" font-size="13" fill="var(--mute)" font-family="Source Sans 3">${d.topLabel || 'morphosyntactic properties'}</text><text x="16" y="${H - 10}" font-size="13" fill="var(--mute)" font-family="Source Sans 3">formal exponents</text>`;
+  d.links.forEach(([a,b]) => { const x1 = pos(d.top.length, a), x2 = pos(d.bot.length, b);
+    o += `<path class="draw" d="M${x1} ${yT + bh} C ${x1} ${(yT+yB)/2 + 20}, ${x2} ${(yT+yB)/2 - 20}, ${x2} ${yB}" fill="none" stroke="var(--terra)" stroke-width="2.4"/>`; });
+  d.top.forEach((l,i) => o += box(pos(d.top.length, i), yT, l, 'color-mix(in srgb,var(--teal) 14%,var(--bg))', 'var(--teal)'));
+  d.bot.forEach((l,i) => o += box(pos(d.bot.length, i), yB, l, i === d.root ? 'var(--bg)' : 'color-mix(in srgb,var(--saff) 24%,var(--bg))', i === d.root ? 'var(--mute)' : 'var(--saff)', i === d.root));
+  s.innerHTML = o;
+}
+const ro = new ResizeObserver(drawType); ro.observe($('exsvg'));
+
+document.addEventListener('click', e => {
+  const sb = e.target.closest('#scripts button'); if (sb) { clearInterval(timer); setName(+sb.dataset.k); }
+  const tb = e.target.closest('#tabs button'); if (tb) showType(+tb.dataset.k);
+  const f = e.target.closest('img.zoom'); if (f) { $('lb').querySelector('img').src = f.src; $('lb').classList.add('on'); }
+  if (e.target.closest('#lb')) $('lb').classList.remove('on');
+});
+const gal = $('gal'); const step = dir => gal.scrollBy({left: dir * (gal.querySelector('figure')?.offsetWidth + 16 || 300), behavior: 'smooth'});
+$('gp').onclick = () => step(-1); $('gn').onclick = () => step(1);
+gal.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+$('form').addEventListener('submit', async e => {
+  const f = e.target; if (f.action.includes('YOUR_FORM_ID')) { e.preventDefault(); $('sent').hidden = false; $('sent').textContent = 'The form is not connected yet. Please write to ' + D.profile.email + '.'; return; }
+  e.preventDefault();
+  try { const r = await fetch(f.action, {method:'POST', body:new FormData(f), headers:{Accept:'application/json'}}); $('sent').hidden = false; $('sent').textContent = r.ok ? 'Thank you, your message has been received.' : 'Sorry, the message could not be sent. Please use email.'; if (r.ok) f.reset(); }
+  catch { $('sent').hidden = false; $('sent').textContent = 'Sorry, the message could not be sent. Please use email.'; }
+});
+
+render(); startCycle();
+// When served online, the latest content edited in the admin panel is read from data/*.json.
+if (location.protocol.startsWith('http')) {
+  const keys = ['profile','thesis','publications','talks','posters','events','teaching','collaborations','gallery','posts'];
+  Promise.all(keys.map(k => fetch('data/' + k + '.json').then(r => r.ok ? r.json() : null).catch(() => null))).then(rs => {
+    let changed = false; rs.forEach((r,i) => { if (r) { D[keys[i]] = Array.isArray(r.items) ? r.items : r; changed = true; } });
+    if (changed) { render(); startCycle(); }
+  });
+}
+}
+</script>
+<!-- Visitor statistics (GoatCounter): replace YOURCODE after sign-up and remove the comment marks. -->
+<!-- <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script> -->
+</body>
+</html>

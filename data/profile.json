@@ -1,0 +1,60 @@
+{
+  "name_latin": "Abdessamed Zaaraoui",
+  "title": "Doctoral researcher in linguistics",
+  "affiliations": [
+    "Faculty of Letters and Human Sciences, Mohammed V University in Rabat",
+    "Structures Formelles du Langage (SFL, UMR 7023), CNRS / Université Paris 8 — cotutelle"
+  ],
+  "email": "abdessamed.zaaraoui@um5r.ac.ma",
+  "links": {
+    "scholar": "https://scholar.google.com/citations?view_op=search_authors&mauthors=Abdessamed+Zaaraoui",
+    "orcid": "",
+    "linkedin": "https://www.linkedin.com/in/abdessamed-zaaraoui-0b81602b6",
+    "researchgate": ""
+  },
+  "name_variants": [
+    {
+      "label": "Latin script",
+      "text": "Abdessamed Zaaraoui",
+      "lang": "en",
+      "class": ""
+    },
+    {
+      "label": "Arabic script",
+      "text": "عبد الصمد الزعراوي",
+      "lang": "ar",
+      "class": "arabic"
+    },
+    {
+      "label": "Rabat Darija, IPA",
+      "text": "[ʕabdə sˤamˤad azʕrawi]",
+      "lang": "und-fonipa",
+      "class": "ipa"
+    },
+    {
+      "label": "Tifinagh (Tashlhiyt)",
+      "text": "ⵄⴰⴱⴷⴻ ⵚⴰⵎⴰⴷ ⴰⵣⵄⵔⴰⵡⵉ",
+      "lang": "shi-Tfng",
+      "class": "tifinagh"
+    },
+    {
+      "label": "Syriac script (Aramaic)",
+      "text": "ܥܒܕ ܐܠܨܡܕ ܐܠܙܥܪܐܘܝ",
+      "lang": "syc",
+      "class": "syriac"
+    }
+  ],
+  "bio": "I am a doctoral researcher in linguistics at Mohammed V University in Rabat, in cotutelle with Université Paris 8 (SFL, UMR 7023 CNRS). My work sits at the phonology–morphology interface. My thesis offers a constraint-based analysis of exponence in Moroccan Arabic, covering multiple, cumulative, syncretic, zero, discontinuous and subtractive exponence. I also work on Tashlhiyt and other Amazigh varieties, and on Standard Arabic for comparison. I teach at the Faculty of Letters and Human Sciences in Rabat.",
+  "interests": [
+    "Phonology–morphology interface",
+    "Morphological exponence",
+    "Syncretism and feature neutralisation",
+    "Templatic and non-concatenative morphology",
+    "Optimality Theory and realisational morphology",
+    "Moroccan Arabic (Darija)",
+    "Tashlhiyt and Amazigh",
+    "Standard Arabic (comparative)",
+    "Sociolinguistics and language attitudes"
+  ],
+  "portrait": "assets/img/portrait.jpg"
+}

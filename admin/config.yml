@@ -1,0 +1,181 @@
+# Admin panel (Decap CMS). Every section of the site is editable here.
+# On your computer: run `npx decap-server` in the website folder, plus `python3 -m http.server 8000`,
+# then open http://localhost:8000/admin/
+# Online: replace YOUR_GITHUB_USERNAME/YOUR_REPO below (see README).
+backend:
+  name: github
+  repo: abdessamedzaaraoui-cell/abdessamedzaaraoui-cell.github.io
+  branch: main
+local_backend: true
+media_folder: assets/img/uploads
+public_folder: assets/img/uploads
+locale: en
+
+collections:
+  - name: content
+    label: Website content
+    editor: {preview: false}
+    files:
+      - name: posts
+        label: "News posts (with pictures)"
+        file: data/posts.json
+        fields:
+          - name: items
+            label: Posts
+            label_singular: post
+            widget: list
+            summary: "{{date}} · {{title}}"
+            fields:
+              - {name: date, label: Date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD"}
+              - {name: title, label: Title}
+              - {name: image, label: Picture, widget: image, required: false}
+              - {name: body, label: Text (leave a blank line between paragraphs), widget: text}
+              - {name: link, label: Link to a website (optional), required: false}
+
+      - name: gallery
+        label: Photo gallery
+        file: data/gallery.json
+        fields:
+          - name: items
+            label: Photos and videos
+            label_singular: photo
+            widget: list
+            summary: "{{caption}}"
+            fields:
+              - {name: image, label: Photo (or video cover), widget: image}
+              - {name: caption, label: Caption}
+              - {name: video, label: Video file (optional, MP4), widget: file, required: false}
+              - {name: link, label: Link to a website (optional), required: false}
+
+      - name: profile
+        label: Profile, portrait and name scripts
+        file: data/profile.json
+        fields:
+          - {name: portrait, label: Portrait photo, widget: image}
+          - {name: name_latin, label: Name}
+          - {name: title, label: Title line}
+          - {name: affiliations, label: Affiliations, widget: list}
+          - {name: email, label: Public email}
+          - name: links
+            label: Profiles and websites
+            widget: object
+            fields:
+              - {name: scholar, label: Google Scholar URL, required: false}
+              - {name: linkedin, label: LinkedIn URL, required: false}
+              - {name: orcid, label: ORCID URL, required: false}
+              - {name: researchgate, label: ResearchGate URL, required: false}
+          - name: name_variants
+            label: Name in different scripts
+            widget: list
+            summary: "{{label}}: {{text}}"
+            fields:
+              - {name: label, label: Label}
+              - {name: text, label: Text}
+              - {name: lang, label: Language tag}
+              - {name: class, label: Script style, widget: select, options: ["", "arabic", "ipa", "tifinagh", "syriac", "ethiopic", "musnad", "phoenician"], required: false}
+          - {name: bio, label: Short biography, widget: text}
+          - {name: interests, label: Research areas, widget: list}
+
+      - name: thesis
+        label: Thesis
+        file: data/thesis.json
+        fields:
+          - {name: title, label: Title}
+          - {name: institutions, label: Institutions}
+          - {name: supervisors, label: Supervisors, required: false}
+          - {name: years, label: Years}
+          - {name: summary, label: Summary, widget: text}
+          - {name: image, label: Picture (optional), widget: image, required: false}
+          - name: types
+            label: Exponence types
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - {name: name, label: Type}
+              - {name: def, label: Definition, widget: text}
+              - {name: note, label: Note on Moroccan Arabic, widget: text}
+          - {name: examples_note, label: Extra note, widget: text, required: false}
+
+      - name: publications
+        label: Publications
+        file: data/publications.json
+        fields:
+          - name: items
+            label: Publications
+            label_singular: publication
+            widget: list
+            summary: "{{year}} · {{title}}"
+            fields:
+              - {name: year, label: Year, widget: number}
+              - {name: type, label: "Type (Journal article, Book chapter, ...)"}
+              - {name: authors, label: Authors}
+              - {name: title, label: Title}
+              - {name: venue, label: Venue}
+              - {name: link, label: Link or DOI URL, required: false}
+              - {name: pdf, label: PDF file, widget: file, required: false}
+              - {name: image, label: Picture (optional), widget: image, required: false}
+
+      - name: talks
+        label: Conference presentations
+        file: data/talks.json
+        fields: &talk
+          - name: items
+            label: Entries
+            label_singular: entry
+            widget: list
+            summary: "{{date}} · {{title}}"
+            fields:
+              - {name: date, label: Date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD"}
+              - {name: kind, label: "Kind (Talk, Poster, Keynote ...)"}
+              - {name: title, label: Title}
+              - {name: event, label: Event}
+              - {name: place, label: Place}
+              - {name: with, label: Co-presenter(s), required: false}
+              - {name: photo, label: Photo, widget: image, required: false}
+              - {name: slides, label: Slides or poster PDF, widget: file, required: false}
+      - {name: posters, label: Posters, file: data/posters.json, fields: *talk}
+
+      - name: teaching
+        label: Teaching
+        file: data/teaching.json
+        fields:
+          - name: items
+            label: Courses
+            label_singular: course
+            widget: list
+            summary: "{{period}} · {{course}}"
+            fields:
+              - {name: period, label: Period}
+              - {name: course, label: Course}
+              - {name: programme, label: Programme}
+              - {name: institution, label: Institution}
+              - {name: details, label: Notes, required: false}
+              - {name: image, label: Picture (optional), widget: image, required: false}
+
+      - name: events
+        label: Events and training
+        file: data/events.json
+        fields:
+          - name: items
+            label: Events
+            label_singular: event
+            widget: list
+            summary: "{{date}} · {{title}}"
+            fields:
+              - {name: date, label: Date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD"}
+              - {name: role, label: "Role (Organised, Attended, Chaired ...)"}
+              - {name: title, label: Title}
+              - {name: place, label: Place}
+              - {name: image, label: Picture (optional), widget: image, required: false}
+
+      - name: collaborations
+        label: Collaborations
+        file: data/collaborations.json
+        fields:
+          - name: items
+            label: Collaborators
+            widget: list
+            fields:
+              - {name: name, label: Name}
+              - {name: affiliation, label: Affiliation, required: false}
+              - {name: topic, label: Topic}

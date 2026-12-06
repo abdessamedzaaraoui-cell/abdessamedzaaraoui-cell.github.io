@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "date": "2025-06-25",
+      "role": "Attended",
+      "title": "LangLit Talks 2 — Hamid Ouali, Explaining linguistic change: A perspective from Amazigh and Arabic",
+      "place": "FLSH Rabat",
+      "image": ""
+    },
+    {
+      "date": "2025-06-01",
+      "role": "Completed",
+      "title": "RISE: Research for Impact and Social Engagement (IMRaD writing programme)",
+      "place": "Moroccan Institute for Advanced Studies, Mohammed V University",
+      "image": ""
+    },
+    {
+      "date": "2025-03-11",
+      "role": "Attended",
+      "title": "Elsevier Researcher Academy — Author workshop",
+      "place": "IMIST, Rabat",
+      "image": ""
+    }
+  ]
+}

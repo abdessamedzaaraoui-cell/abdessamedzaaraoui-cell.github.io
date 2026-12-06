@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "date": "2025-12-18",
+      "kind": "Talk",
+      "title": "Syncretism and feature neutralization in Moroccan Arabic: A realizational OT account",
+      "event": "International Conference on Phonology and Its Interfaces",
+      "place": "Ibn Tofail University, Kenitra",
+      "with": "",
+      "photo": "",
+      "slides": ""
+    },
+    {
+      "date": "2025-10-29",
+      "kind": "Talk (online)",
+      "title": "Multiple exponence in the morphology of Tashlhiyt and Moroccan Arabic",
+      "event": "Atelier de phonologie, SFL (UMR 7023)",
+      "place": "CNRS / Université Paris 8",
+      "with": "Hamza Sellami",
+      "photo": "",
+      "slides": ""
+    },
+    {
+      "date": "2025-05-29",
+      "kind": "Talk",
+      "title": "Determinants of EFL learners' behavioral intentions to use Rosetta Stone: A case study from Moroccan higher education",
+      "event": "International Conference on the Power of Communication, Media, Translation and Education for Global Engagement",
+      "place": "Mohammed First University, Oujda",
+      "with": "",
+      "photo": "assets/img/gallery/oujda-1.jpg",
+      "slides": ""
+    },
+    {
+      "date": "2025-05-21",
+      "kind": "Talk",
+      "title": "Bridging gaps in English learning: Moroccan EFL learners' acceptance and use of Rosetta Stone",
+      "event": "Fifth National Doctoral Symposium",
+      "place": "Chouaib Doukkali University, El Jadida",
+      "with": "Hamza Sellami",
+      "photo": "",
+      "slides": ""
+    }
+  ]
+}
