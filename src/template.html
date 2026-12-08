@@ -143,7 +143,7 @@ footer{background:var(--teal2);color:#cfe3e2;padding:28px max(5vw,16px);display:
 </style>
 </head>
 <body>
-<nav class="nav"><a class="brand" href="#top">A. Zaaraoui</a><div class="links"><a href="#research">Research</a><a href="#thesis">Thesis</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></nav>
+<nav class="nav"><a class="brand" href="#top">A. Zaaraoui</a><div class="links"><a href="#research">Research</a><a href="#thesis">Thesis</a><a href="#news">News</a><a href="#publications">Papers</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></nav>
 
 <header class="hero" id="top">
   <svg class="zel" aria-hidden="true"><defs><pattern id="z" width="80" height="80" patternUnits="userSpaceOnUse"><g fill="none" stroke="#fff" stroke-width="1.4"><path d="M40 4 50 30 76 40 50 50 40 76 30 50 4 40 30 30Z"/><rect x="22" y="22" width="36" height="36" transform="rotate(45 40 40)"/><rect x="22" y="22" width="36" height="36"/><circle cx="40" cy="40" r="7"/><path d="M0 0 12 12M80 0 68 12M0 80 12 68M80 80 68 68"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#z)"/></svg>
@@ -210,7 +210,7 @@ footer{background:var(--teal2);color:#cfe3e2;padding:28px max(5vw,16px);display:
 </div></section>
 
 <section class="band alt" id="publications"><div class="wrap">
-  <h2>Publications</h2>
+  <h2>Papers &amp; publications</h2>
   <p class="lead">Articles, chapters and theses. The complete, up-to-date list is on <a id="schol" href="#">Google Scholar</a>.</p>
   <div class="pubs" id="pubs"></div>
 </div></section>
@@ -293,7 +293,7 @@ function render() {
   $('ts').textContent = th.summary;
   if (th.image) { $('timg').src = th.image; $('timg').hidden = false; } else $('timg').hidden = true;
   $('tabs').innerHTML = (th.types||[]).map((t,k) => `<button role="tab" data-k="${k}">${esc(t.name)}</button>`).join('');
-  $('pubs').innerHTML = [...(D.publications||[])].sort((a,b) => b.year - a.year).map(x => `<article class="pub"><div class="yr">${esc(x.year)}</div><div><span class="pill">${esc(x.type)}</span><p class="t">${esc(x.title)}</p><p class="v">${esc(String(x.authors).replace(/\.$/,''))}. ${esc(x.venue)}</p>${x.link ? `<a class="doi" href="${esc(x.link)}" target="_blank" rel="noopener">Read online →</a> ` : ''}${x.pdf ? `<a class="doi" href="${esc(x.pdf)}" target="_blank" rel="noopener">PDF →</a>` : ''}</div></article>`).join('');
+  $('pubs').innerHTML = [...(D.publications||[])].sort((a,b) => b.year - a.year).map(x => `<article class="pub"><div class="yr">${esc(x.year)}</div><div><span class="pill">${esc(x.type)}</span><p class="t">${esc(x.title)}</p><p class="v">${esc(String(x.authors).replace(/\.$/,''))}. ${esc(x.venue)}</p>${x.link ? `<a class="doi" href="${esc(x.link)}" target="_blank" rel="noopener">Journal page →</a> ` : ''}${x.pdf ? `<a class="doi" href="${esc(x.pdf)}" target="_blank" rel="noopener">PDF →</a>` : ''}</div></article>`).join('');
   const byD = a => [...(a||[])].sort((x,y) => String(y.date).localeCompare(String(x.date)));
   const tli = x => `<li><div class="d">${fmt(x.date)} · ${esc(x.kind)}</div><p class="t">${esc(x.title)}</p><div class="w">${esc(x.event)}, ${esc(x.place)}${x.with ? ' · with ' + esc(x.with) : ''}</div>${x.slides ? `<a class="sl" href="${esc(x.slides)}" target="_blank" rel="noopener">Slides / PDF →</a>` : ''}${x.photo ? `<img class="ph zoom" src="${esc(x.photo)}" alt="${esc(x.title)}" loading="lazy">` : ''}</li>`;
   $('talklist').innerHTML = byD(D.talks).map(tli).join('') || '<li class="empty">Coming soon.</li>';
