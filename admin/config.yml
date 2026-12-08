@@ -113,7 +113,8 @@ collections:
               - {name: authors, label: Authors}
               - {name: title, label: Title}
               - {name: venue, label: Venue}
-              - {name: link, label: Link or DOI URL, required: false}
+              - {name: link, label: Journal page URL, required: false}
+              - {name: doi, label: DOI URL (https://doi.org/...), required: false}
               - {name: pdf, label: PDF file, widget: file, required: false}
               - {name: image, label: Picture (optional), widget: image, required: false}
 

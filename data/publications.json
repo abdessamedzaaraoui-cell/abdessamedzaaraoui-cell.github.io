@@ -8,27 +8,30 @@
       "venue": "In A. Korangy & K. Bensoukas (eds.), Springer Handbooks in Languages and Linguistics. Springer.",
       "link": "",
       "image": "",
-      "pdf": ""
+      "pdf": "",
+      "doi": ""
     },
     {
       "year": 2026,
       "type": "Journal article",
       "authors": "Zaaraoui, A. & Sellami, H.",
       "title": "Bridging gaps in English learning: Moroccan EFL learners' acceptance and use of Rosetta Stone",
-      "venue": "The Moroccan Journal of Communication Studies 6(10). Selected paper from the conference “The Power of Communication: Media, Translation, and Education for Global Engagement”, FLSH Oujda, 2025. DOI: 10.34874/PRSM.mjcs-vol6iss10.9981",
+      "venue": "The Moroccan Journal of Communication Studies 6(10). Selected paper from the conference “The Power of Communication: Media, Translation, and Education for Global Engagement”, FLSH Oujda, 2025.",
       "link": "https://journals.imist.ma/index.php/MJCS/en/article/view/9981",
       "image": "",
-      "pdf": "https://journals.imist.ma/index.php/MJCS/en/article/view/9981/8012"
+      "pdf": "https://journals.imist.ma/index.php/MJCS/en/article/view/9981/8012",
+      "doi": "https://doi.org/10.34874/PRSM.mjcs-vol6iss10.9981"
     },
     {
       "year": 2024,
       "type": "Journal article",
       "authors": "Zaaraoui, A.",
       "title": "Impact of academic foreign language learning on the linguistic attitudes of UM5 English department students",
-      "venue": "International Journal of Arabic Linguistics 10(2), 126–141. DOI: 10.34874/PRSM.ijal-vol10.45891",
+      "venue": "International Journal of Arabic Linguistics 10(2), 126–141.",
       "link": "https://revues.imist.ma/index.php/IJAL/en/article/view/45891",
       "image": "",
-      "pdf": "https://revues.imist.ma/index.php/IJAL/en/article/view/45891/26006"
+      "pdf": "https://revues.imist.ma/index.php/IJAL/en/article/view/45891/26006",
+      "doi": "https://doi.org/10.34874/PRSM.ijal-vol10.45891"
     },
     {
       "year": 2024,
@@ -38,7 +41,8 @@
       "venue": "Mohammed V University in Rabat.",
       "link": "",
       "image": "",
-      "pdf": ""
+      "pdf": "",
+      "doi": ""
     },
     {
       "year": 2022,
@@ -48,7 +52,8 @@
       "venue": "Faculty of Letters and Human Sciences, Mohammed V University in Rabat.",
       "link": "",
       "image": "",
-      "pdf": ""
+      "pdf": "",
+      "doi": ""
     }
   ]
 }
