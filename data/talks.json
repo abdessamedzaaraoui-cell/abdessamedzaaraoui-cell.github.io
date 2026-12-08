@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "date": "2026-05-21",
+      "kind": "Talk",
+      "title": "Participial structure and syncretism in Moroccan Arabic",
+      "event": "PhD and Young Researchers Seminar of the LLF and SFL laboratories",
+      "place": "Paris",
+      "photo": "",
+      "slides": "",
+      "certificate": "assets/certificates/llf-sfl-seminar-2026.pdf",
+      "with": ""
+    },
+    {
+      "date": "2026-04-30",
+      "kind": "Talk",
+      "title": "Syncretism as a consequence of structural constraints in Moroccan Arabic verbal morphology",
+      "event": "Manchester Forum in Linguistics (MFiL 2026)",
+      "place": "The University of Manchester, UK",
+      "photo": "",
+      "slides": "",
+      "certificate": "assets/certificates/mfil-2026-manchester.jpg",
+      "with": ""
+    },
+    {
       "date": "2025-12-18",
       "kind": "Talk",
       "title": "Syncretism and feature neutralization in Moroccan Arabic: A realizational OT account",
@@ -8,7 +30,8 @@
       "place": "Ibn Tofail University, Kenitra",
       "with": "",
       "photo": "",
-      "slides": ""
+      "slides": "",
+      "certificate": ""
     },
     {
       "date": "2025-10-29",
@@ -18,7 +41,8 @@
       "place": "CNRS / Université Paris 8",
       "with": "Hamza Sellami",
       "photo": "",
-      "slides": ""
+      "slides": "",
+      "certificate": ""
     },
     {
       "date": "2025-05-29",
@@ -28,7 +52,8 @@
       "place": "Mohammed First University, Oujda",
       "with": "",
       "photo": "assets/img/gallery/oujda-1.jpg",
-      "slides": ""
+      "slides": "",
+      "certificate": ""
     },
     {
       "date": "2025-05-21",
@@ -38,7 +63,8 @@
       "place": "Chouaib Doukkali University, El Jadida",
       "with": "Hamza Sellami",
       "photo": "",
-      "slides": ""
+      "slides": "",
+      "certificate": ""
     }
   ]
 }

@@ -1,25 +1,44 @@
 {
   "items": [
     {
+      "date": "2026-10-26",
+      "role": "Completed",
+      "title": "LaTeX course for doctoral students (6 ECTS), 2025–26",
+      "place": "Doctoral School Cognition, Langage, Interaction (ED 224), Université Paris 8",
+      "image": "",
+      "certificate": "assets/certificates/paris8-latex-course-2025-26.pdf"
+    },
+    {
+      "date": "2026-07-01",
+      "role": "Attended",
+      "title": "23rd Meeting of the French Phonology Network (RFP), 1–3 July 2026",
+      "place": "Université Paris Cité",
+      "image": "",
+      "certificate": ""
+    },
+    {
       "date": "2025-06-25",
       "role": "Attended",
       "title": "LangLit Talks 2 — Hamid Ouali, Explaining linguistic change: A perspective from Amazigh and Arabic",
       "place": "FLSH Rabat",
-      "image": ""
+      "image": "",
+      "certificate": ""
     },
     {
       "date": "2025-06-01",
       "role": "Completed",
       "title": "RISE: Research for Impact and Social Engagement (IMRaD writing programme)",
       "place": "Moroccan Institute for Advanced Studies, Mohammed V University",
-      "image": ""
+      "image": "",
+      "certificate": ""
     },
     {
       "date": "2025-03-11",
       "role": "Attended",
       "title": "Elsevier Researcher Academy — Author workshop",
       "place": "IMIST, Rabat",
-      "image": ""
+      "image": "",
+      "certificate": ""
     }
   ]
 }

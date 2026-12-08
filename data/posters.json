@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "date": "2026-07-08",
+      "kind": "Poster",
+      "title": "Participial exponence and structural licensing in Moroccan Arabic: A strict-CV account",
+      "event": "4th Moroccan Linguistics Forum (MLF 4)",
+      "place": "FLSH Ain Chock, Hassan II University of Casablanca",
+      "with": "",
+      "photo": "",
+      "slides": "",
+      "certificate": "assets/certificates/mlf4-casablanca-2026.jpg"
+    },
+    {
+      "date": "2026-06-19",
+      "kind": "Poster (presented in absentia)",
+      "title": "Can one morpheme encode multiple grammatical functions? Syncretism and morphological economy in Moroccan Arabic",
+      "event": "Workshop “Phonomorphology at the Interface”, 22nd International Morphology Meeting (IMM22)",
+      "place": "Budapest, Hungary",
+      "with": "",
+      "photo": "",
+      "slides": "",
+      "certificate": "assets/certificates/imm22-budapest-2026.pdf"
+    },
+    {
       "date": "2025-05-15",
       "kind": "Poster",
       "title": "Issues in syncretism in the morphological system of Moroccan Arabic: An optimality-theoretic analysis",
@@ -8,7 +30,8 @@
       "place": "FLSH, Mohammed V University in Rabat",
       "with": "",
       "photo": "assets/img/gallery/poster-2.jpg",
-      "slides": ""
+      "slides": "",
+      "certificate": ""
     }
   ]
 }

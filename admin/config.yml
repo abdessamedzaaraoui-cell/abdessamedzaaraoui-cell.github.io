@@ -136,6 +136,7 @@ collections:
               - {name: with, label: Co-presenter(s), required: false}
               - {name: photo, label: Photo, widget: image, required: false}
               - {name: slides, label: Slides or poster PDF, widget: file, required: false}
+              - {name: certificate, label: Certificate (image or PDF), widget: file, required: false}
       - {name: posters, label: Posters, file: data/posters.json, fields: *talk}
 
       - name: teaching
@@ -170,6 +171,7 @@ collections:
               - {name: title, label: Title}
               - {name: place, label: Place}
               - {name: image, label: Picture (optional), widget: image, required: false}
+              - {name: certificate, label: Certificate (image or PDF), widget: file, required: false}
 
       - name: collaborations
         label: Collaborations
