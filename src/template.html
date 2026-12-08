@@ -55,7 +55,8 @@ h3{font-size:22px}
 .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
 .arch{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:3/4}
 .arch .frame{position:absolute;inset:0;border-radius:190px 190px 14px 14px;overflow:hidden;background:#e9e2d4;border:6px solid var(--saff);box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;opacity:0;transition:opacity 1.6s ease}
+.arch img.on{opacity:1}
 .arch .tag{position:absolute;left:-18px;bottom:28px;background:var(--terra);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
 .arch .tag span{display:block;font-family:"Noto Serif",serif;font-size:18px}
 .ribbon{background:var(--teal2);color:#cfe3e2;white-space:nowrap;overflow:hidden;font-family:"Noto Serif",serif;font-size:22px;padding:12px 0}
@@ -274,7 +275,11 @@ let D = JSON.parse($('site-data').textContent);
 function render() {
   const p = D.profile, th = D.thesis, v = p.name_variants || [];
   $('kick').textContent = p.title;
-  if (p.portrait) $('portrait').src = p.portrait;
+  const ps = (p.portraits||[]).map(x => x.image || x).filter(Boolean); if (!ps.length && p.portrait) ps.push(p.portrait);
+  const fr = $('portrait').parentNode; fr.querySelectorAll('img.extra').forEach(i => i.remove());
+  ps.forEach((src, k) => { const im = k ? Object.assign(document.createElement('img'), {className:'extra', alt:'', src}) : $('portrait'); if (!k) im.src = src; im.classList.toggle('on', !k); if (k) fr.appendChild(im); });
+  clearInterval(window.pt); let pi = 0; const imgs = fr.querySelectorAll('img');
+  if (imgs.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) window.pt = setInterval(() => { imgs[pi].classList.remove('on'); pi = (pi + 1) % imgs.length; imgs[pi].classList.add('on'); }, 5000);
   $('affil').innerHTML = (p.affiliations||[]).map(esc).join('<br>');
   $('scripts').innerHTML = v.map((x,k) => `<button data-k="${k}" aria-pressed="false"><b class="${cls[x.class]||''}" dir="${rtl.includes(x.class)?'rtl':'ltr'}">${esc(x.text)}</b><small>${esc(x.label)}</small></button>`).join('');
   const L = p.links || {};

@@ -56,5 +56,16 @@
     "Standard Arabic (comparative)",
     "Sociolinguistics and language attitudes"
   ],
-  "portrait": "assets/img/portrait-suit.jpg"
+  "portrait": "assets/img/portrait-suit.jpg",
+  "portraits": [
+    {
+      "image": "assets/img/portrait-suit.jpg"
+    },
+    {
+      "image": "assets/img/portrait.jpg"
+    },
+    {
+      "image": "assets/img/portrait-mfil.jpg"
+    }
+  ]
 }
